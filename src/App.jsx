@@ -4,7 +4,6 @@ import { store } from './store';
 import { EditorProvider } from './context/EditorContext';
 import { wsService } from './services/Websockets';
 import { loadPosts } from './store/postsSlice';
-import Header from './components/layout/Header';
 import RichTextEditor from './components/editor/RichTextEditor';
 import PostsFeed from './components/posts/PostsFeed';
 import './styles/global.css';
@@ -80,17 +79,10 @@ function AppContent() {
 
   return (
     <div className="app">
-      <Header />
       
       <main className="container main-content">
         <div>
           <section className="section">
-            <div className="editor-section">
-              <h2 className="editor-title">Share Your Thoughts</h2>
-              <p className="editor-description">
-                Create rich, engaging posts with our advanced text editor. Format your content with headings, lists, quotes, and more.
-              </p>
-            </div>
             <RichTextEditor />
           </section>
 
@@ -100,24 +92,6 @@ function AppContent() {
         </div>
       </main>
 
-      <footer className="footer">
-        <div className="container">
-          <div className="footer-content">
-            <p className="footer-text">
-              © 2025 SocialPost. Built with Lexical, React, and modern web technologies.
-            </p>
-            <div className="footer-features">
-              <span>WebSocket Ready</span>
-              <span>•</span>
-              <span>Real-time Features</span>
-              <span>•</span>
-              <span>Production Ready</span>
-              <span>•</span>
-              <span>Auto-Save Enabled</span>
-            </div>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }

@@ -1,0 +1,110 @@
+/* Container wraps everything */
+.editor-container {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  max-width: 690px;
+  margin: 20px auto; 
+  overflow: hidden;
+  padding: 10px; 
+  gap: 12px;    
+}
+
+.toolbar-wrapper {
+   display: flex;
+  flex-direction: row;
+  align-items: center;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+.editor-wrapper {
+  border: 1px solid #ddd;
+   background: #f8f9fa;
+  border-radius: 6px;
+  padding: 12px;
+  min-height: auto;
+  background: white;
+}
+.markdown-mode {
+  background-color: #F0F2F5;
+  font-family: "Courier New", monospace;
+  white-space: pre-wrap;
+  padding: 10px;
+}
+
+
+.editor-input {
+  position: relative;
+  height: auto;
+  min-height: 200px;
+  outline: none;
+  padding: 10px;
+  line-height: 1.5;
+}
+
+/* Placeholder styling */
+.editor-placeholder {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #aaa;
+  pointer-events: none;
+  font-size: 14px;
+}
+
+
+.editor-footer {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.editor-hint {
+  background-color: rgba(241, 239, 248, 1);
+  display: flex;
+  border-radius: 5px;
+  padding: 8px;
+  gap: 8px;
+  font-size: 14px;
+  font-style: italic;
+  color: black;
+}
+
+.post-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* Typography */
+.prose-h1 {
+  font-size: 32px;
+  font-weight: bold;
+  
+}
+
+.prose-h2 {
+  font-size: 24px;
+ font-weight: bold;
+
+}
+
+.prose-h3 {
+  font-size: 20px;
+ font-weight: bold;
+
+}
+
+.prose blockquote {
+   border-left: 4px solid rgb(216, 215, 215);
+  padding-left: 16px;
+  color: #64748b;
+  background-color: #f8fafc;
+  padding: 8px 16px;
+  margin: 8px 0;
+  
+}

@@ -53,7 +53,7 @@ const IconDropdown = ({ options, value, onChange, className = "" }) => {
           </span>
         </div>
         <span className="dropdown-chevron">
-          {isOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+          {isOpen ? <ChevronUp size={18} color='black'/> : <ChevronDown size={18} color='black'/>}
         </span>
       </button>
       
